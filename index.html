@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookieraa — Soft Cookies Premium Yang Bikin Nagih</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cookie: {
+                            dark: '#3E2723',    /* Deep Chocolate */
+                            medium: '#D7CCC8',  /* Milk/Latte */
+                            light: '#FDFBF7',   /* Cream Base */
+                            accent: '#D87A56',  /* Warm Amber/Terracotta */
+                            gold: '#BCAAA4'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cookie-light text-cookie-dark font-sans antialiased selection:bg-cookie-accent selection:text-white">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 left-0 right-0 bg-cookie-light/80 backdrop-blur-md z-50 border-b border-cookie-medium/30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl sm:text-3xl font-800 tracking-wide text-cookie-dark">
+                cookie<span class="text-cookie-accent">raa.</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8 font-medium text-sm tracking-wider uppercase">
+                <a href="#cerita" class="hover:text-cookie-accent transition-colors">Rahasia Kami</a>
+                <a href="#menu" class="hover:text-cookie-accent transition-colors">Menu</a>
+                <a href="#bahan" class="hover:text-cookie-accent transition-colors">Bahan Premium</a>
+            </div>
+            <div>
+                <a href="https://wa.me/6283104733817" target="_blank" class="bg-cookie-dark text-cookie-light px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-cookie-accent hover:text-white transition-all duration-300 shadow-sm">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Text -->
+                <div class="md:col-span-7 space-y-6 text-center md:text-left z-10">
+                    <span class="inline-block bg-cookie-accent/10 text-cookie-accent font-semibold px-4 py-1.5 rounded-full text-xs uppercase tracking-widest">
+                        Freshly Baked Every Day
+                    </span>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-800 leading-tight">
+                        Sensasi <span class="italic text-cookie-accent font-normal">Soft & Chewy</span> di Setiap Gigitan.
+                    </h1>
+                    <p class="text-cookie-dark/80 text-base sm:text-lg max-w-xl mx-auto md:mx-0 font-light leading-relaxed">
+                        Dibuat dari 100% mentega murni dan cokelat premium. Renyah di luar, namun super lembut, padat, dan lumer di dalam.
+                    </p>
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#menu" class="bg-cookie-accent text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-cookie-accent/20 hover:bg-cookie-dark transition-all duration-300 text-center">
+                            Lihat Varian Menu
+                        </a>
+                        <a href="#cerita" class="border border-cookie-dark/20 text-cookie-dark px-8 py-4 rounded-xl font-semibold hover:bg-cookie-dark hover:text-white transition-all duration-300 text-center">
+                            Pelajari Rahasia Kami
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="md:col-span-5 flex justify-center relative">
+                    <div class="absolute -inset-4 bg-cookie-accent/10 rounded-full blur-3xl -z-10"></div>
+                    <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-3xl overflow-hidden shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white">
+                        <!-- GANTI URL DI BAWAH INI DENGAN GAMBAR HERO ANDA -->
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80" 
+                             alt="Cookieraa Fresh Baked Soft Cookies" 
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-cookie-medium/20 max-w-6xl mx-auto">
+
+    <!-- OUR SECRET / VALUE PROPOSITION -->
+    <section id="cerita" class="py-20 bg-cookie-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="font-serif text-3xl sm:text-4xl font-800">Kenapa Cookieraa Berbeda?</h2>
+                <p class="text-cookie-dark/70 font-light">Kami tidak berkompromi soal rasa. Setiap keping kue melewati proses kurasi bahan terbaik untuk hasil yang sempurna.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Point 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-cookie-medium/20 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-cookie-accent/10 rounded-xl flex items-center justify-center text-xl text-cookie-accent mb-6">🧈</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">100% Pure Butter</h3>
+                    <p class="text-cookie-dark/70 text-sm leading-relaxed font-light">Bukan margarin biasa. Mentega murni memberikan aroma wangi yang khas dan tekstur yang langsung lumer saat digigit.</p>
+                </div>
+                <!-- Point 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-cookie-medium/20 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-cookie-accent/10 rounded-xl flex items-center justify-center text-xl text-cookie-accent mb-6">🟤</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Authentic Brown Sugar</h3>
+                    <p class="text-cookie-dark/70 text-sm leading-relaxed font-light">Menggunakan gula semut tebu asli untuk mengunci kelembapan alami, menciptakan sensasi karamel manis yang legit dan tengah yang kenyal (*chewy*).</p>
+                </div>
+                <!-- Point 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-cookie-medium/20 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-cookie-accent/10 rounded-xl flex items-center justify-center text-xl text-cookie-accent mb-6">🍫</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Premium Chocolate Chunks</h3>
+                    <p class="text-cookie-dark/70 text-sm leading-relaxed font-light">Isian *dark chocolate* berkualitas tinggi dipotong kasar secara manual agar memberikan ledakan lelehan cokelat maksimal di setiap gigitan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="py-20 bg-cookie-medium/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-cookie-accent font-semibold text-xs tracking-widest uppercase">Pilih Favoritmu</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-800">Varian Menu Cookieraa</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Menu 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group border border-cookie-medium/10">
+                    <div class="h-64 bg-cookie-medium overflow-hidden relative">
+                        <!-- GANTI URL DI BAWAH INI DENGAN GAMBAR CLASSIC CHOCOCHIP -->
+                        <img src="https://i.pinimg.com/736x/d6/d3/d2/d6d3d2a2f7c3a67be200959770138a2f.jpg" 
+                             alt="Classic Chocochip" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 right-4 bg-cookie-dark text-white text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold group-hover:text-cookie-accent transition-colors">Classic Chocochip</h3>
+                            <p class="text-cookie-dark/70 text-sm mt-2 font-light">Kombinasi klasik adonan mentega murni yang wangi dengan taburan *chocolate chips* melimpah yang meleleh sempurna.</p>
+                        </div>
+                        <div class="flex items-center justify-between pt-4 border-t border-cookie-medium/20">
+                            <span class="font-serif text-lg font-bold text-cookie-dark">Rp 18.000<span class="text-xs font-sans font-light text-cookie-dark/60">/pcs</span></span>
+                            <a href="https://wa.me/6283104733817?text=Halo%20Cookieraa,%20saya%20mau%20pesan%20Classic%20Chocochip" target="_blank" class="bg-cookie-accent/10 text-cookie-accent hover:bg-cookie-accent hover:text-white px-4 py-2 rounded-xl text-xs font-semibold transition-all duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group border border-cookie-medium/10">
+                    <div class="h-64 bg-cookie-medium overflow-hidden relative">
+                        <!-- GANTI URL DI BAWAH INI DENGAN GAMBAR DOUBLE CHOCOLATE -->
+                        <img src="https://i.pinimg.com/1200x/aa/61/df/aa61df5d82f191be345f5226d7234a6f.jpg" 
+                             alt="Double Chocolate Deluxe" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 right-4 bg-cookie-accent text-white text-xs font-semibold px-3 py-1 rounded-full">Premium</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold group-hover:text-cookie-accent transition-colors">Double Chocolate Deluxe</h3>
+                            <p class="text-cookie-dark/70 text-sm mt-2 font-light">Surga bagi pecinta cokelat. Adonan berbasis cokelat hitam pekat dipadukan dengan potongan *chocolate chunks* yang melimpah.</p>
+                        </div>
+                        <div class="flex items-center justify-between pt-4 border-t border-cookie-medium/20">
+                            <span class="font-serif text-lg font-bold text-cookie-dark">Rp 20.000<span class="text-xs font-sans font-light text-cookie-dark/60">/pcs</span></span>
+                            <a href="https://wa.me/6283104733817?text=Halo%20Cookieraa,%20saya%20mau%20pesan%20Double%20Chocolate%20Deluxe" target="_blank" class="bg-cookie-accent/10 text-cookie-accent hover:bg-cookie-accent hover:text-white px-4 py-2 rounded-xl text-xs font-semibold transition-all duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group border border-cookie-medium/10">
+                    <div class="h-64 bg-cookie-medium overflow-hidden relative">
+                        <!-- GANTI URL DI BAWAH INI DENGAN GAMBAR SEA SALT CARAMEL -->
+                        <img src="https://i.pinimg.com/1200x/ec/9b/03/ec9b03d037d59be836e171b618b87228.jpg" 
+                             alt="Sea Salt Caramel" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 right-4 bg-cookie-accent text-white text-xs font-semibold px-3 py-1 rounded-full">Favorit</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold group-hover:text-cookie-accent transition-colors">Sea Salt Caramel</h3>
+                            <p class="text-cookie-dark/70 text-sm mt-2 font-light">Perpaduan modern saus karamel *homemade* yang manis-legit dengan taburan kristal *sea salt* alami di atasnya untuk keseimbangan rasa gurih-manis.</p>
+                        </div>
+                        <div class="flex items-center justify-between pt-4 border-t border-cookie-medium/20">
+                            <span class="font-serif text-lg font-bold text-cookie-dark">Rp 20.000<span class="text-xs font-sans font-light text-cookie-dark/60">/pcs</span></span>
+                            <a href="https://wa.me/6283104733817?text=Halo%20Cookieraa,%20saya%20mau%20pesan%20Sea%20Salt%20Caramel" target="_blank" class="bg-cookie-accent/10 text-cookie-accent hover:bg-cookie-accent hover:text-white px-4 py-2 rounded-xl text-xs font-semibold transition-all duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INGREDIENTS DETAIL (ANATOMY) -->
+    <section id="bahan" class="py-20 bg-cookie-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-cookie-accent font-semibold text-xs tracking-widest uppercase">The Anatomy of Our Cookie</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-800">Bedah Bahan Berkualitas Kami</h2>
+                <p class="text-cookie-dark/70 font-light text-sm">Setiap gigitan yang lezat tercipta dari harmoni bahan-bahan pilihan tanpa pengawet.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Base Ingredients -->
+                <div class="bg-white p-6 sm:p-8 rounded-3xl border border-cookie-medium/20 shadow-sm space-y-6">
+                    <h3 class="font-serif text-2xl font-semibold border-b border-cookie-medium/30 pb-3 flex items-center gap-2">
+                        <span class="text-base">1.</span> Bahan Utama Adonan <span class="text-xs font-sans font-light text-cookie-dark/60 block sm:inline">(The Base)</span>
+                    </h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Premium Pure Butter:</strong> Rahasia aroma wangi khas toko roti dan tekstur kue yang lumer saat digigit.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Tepung Terigu Protein Sedang:</strong> Melalui pengayakan halus untuk struktur pas—tidak keras & tidak rapuh.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Brown Sugar Asli:</strong> Memberikan kelembapan alami, rasa manis karamel legit, serta tekstur tengah yang *chewy*.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Gula Pasir Halus:</strong> Membantu membentuk tekstur pinggiran cookies agar sedikit renyah (*crispy edges*).</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Telur Ayam Segar:</strong> Pengikat adonan alami sekaligus pemberi rasa gurih dan kelembutan ekstra.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Ekstrak Vanila Alami:</strong> Penghilang aroma amis telur sekaligus penguat wangi manis yang elegan.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-cookie-accent mt-0.5">✔</span>
+                            <div><strong>Baking Soda & Garam:</strong> Membantu mengembang pas dan menyeimbangkan rasa manis agar tidak bikin enek.</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mix-ins & Toppings -->
+                <div class="bg-white p-6 sm:p-8 rounded-3xl border border-cookie-medium/20 shadow-sm space-y-6 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <h3 class="font-serif text-2xl font-semibold border-b border-cookie-medium/30 pb-3 flex items-center gap-2">
+                            <span class="text-base">2.</span> Isian & Toping <span class="text-xs font-sans font-light text-cookie-dark/60 block sm:inline">(The Mix-ins)</span>
+                        </h3>
+                        <ul class="space-y-5 text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-cookie-accent mt-0.5">✨</span>
+                                <div><strong>Premium Chocolate Chunks & Chips:</strong> Potongan cokelat batangan hitam berkualitias tinggi yang dipotong kasar di dalam adonan agar meleleh sempurna saat dipanggang hangat.</div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-cookie-accent mt-0.5">✨</span>
+                                <div><strong>Saus Karamel Homemade:</strong> Karamel buatan sendiri dari rebusan gula dan krim murni untuk varian rasa modern yang kaya (*rich*).</div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-cookie-accent mt-0.5">✨</span>
+                                <div><strong>Kristal Sea Salt Alami:</strong> Taburan garam laut murni di atas permukaan khusus untuk varian Sea Salt Caramel guna memunculkan dimensi rasa gurih-manis yang unik.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Micro CTA Box -->
+                    <div class="mt-8 bg-cookie-medium/10 p-4 sm:p-6 rounded-2xl border border-cookie-medium/30 text-center">
+                        <p class="font-serif text-base font-semibold text-cookie-dark">Siap Merasakan Kelezatannya?</p>
+                        <p class="text-xs text-cookie-dark/70 mt-1 mb-4">Semua menu dipanggang segar berdasarkan pesanan.</p>
+                        <a href="https://wa.me/6283104733817" target="_blank" class="inline-block w-full bg-cookie-dark text-white py-3 rounded-xl font-medium text-xs tracking-wider uppercase hover:bg-cookie-accent transition-colors">Hubungi Lewat WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-cookie-dark text-cookie-light/90 py-12 border-t border-cookie-dark/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+                <div class="space-y-1">
+                    <p class="font-serif text-2xl font-800 text-white tracking-wide">cookie<span class="text-cookie-accent">raa.</span></p>
+                    <p class="text-xs text-cookie-gold/70 font-light">Premium Soft Cookies, Big Taste in Every Bite.</p>
+                </div>
+                <div class="flex space-x-6 text-sm font-medium">
+                    <a href="#cerita" class="hover:text-cookie-accent transition-colors">Tentang Kami</a>
+                    <a href="#menu" class="hover:text-cookie-accent transition-colors">Menu</a>
+                    <a href="#bahan" class="hover:text-cookie-accent transition-colors">Bahan</a>
+                </div>
+            </div>
+            <hr class="border-cookie-gold/10 my-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-cookie-gold/50 gap-4 text-center">
+                <p>&copy; 2026 Cookieraa. All rights reserved.</p>
+                <p>Made with love for cookie lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
